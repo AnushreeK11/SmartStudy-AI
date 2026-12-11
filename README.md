@@ -43,3 +43,23 @@ The main aim is to make learning easier, save students' time, and support effect
 
 ## Developed As
 A project developed during a one-month online internship in AI and Prompt Engineering through VaultofCodes (05 November 2026 – 04 December 2026).
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Home Page Features
+![Home Features](screenshots/home-features.png)
+
+### Navigation
+![Navigation](screenshots/navigation.png)
+
+### Notes Summarizer
+![Notes Summarizer](screenshots/summarizer-1.png)
+
+![Notes Summarizer Output](screenshots/summarizer-2.png)
+
+![Notes Summarizer Example](screenshots/summarizer-3.png)
+
+### Quiz Generator
+![Quiz Generator](screenshots/quiz.png)
